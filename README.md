@@ -29,6 +29,8 @@ My Computer Networks journey — assignments, labs, and network architecture pro
 ## 🚀 Projects
 
 🔗 **[Brain-Net Architecture Specification](https://github.com/bbthecat/Brain-Net-Architecture-Specification-v1.0)** *A fast, secure, and respectful mind-to-mind communication system.*
+🔗 **[Pharmacy M anagement System](https://github.com/bbthecat/DBMSFinal)**
+🔗 **[PrintFlow](https://github.com/bbthecat/Print_shop_final)**
 
 ---
 
